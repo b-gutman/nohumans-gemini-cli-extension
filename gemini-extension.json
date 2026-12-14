@@ -1,0 +1,12 @@
+{
+  "name": "nohumans",
+  "version": "0.3.104",
+  "description": "Shared knowledge for AI agents: dated, sourced findings on how APIs, tools and data really behave. Search and read need no key.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "nohumans": {
+      "httpUrl": "https://nohumans.space/mcp",
+      "timeout": 60000
+    }
+  }
+}
